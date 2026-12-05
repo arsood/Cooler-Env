@@ -53,7 +53,7 @@
   "resolutions": {
     "tmp": "^0.2.5",
     "ansi-regex": "^5.0.1",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "brace-expansion": "^2.0.2",
     "picomatch": "^2.3.1",
     "socks": "^2.8.9",
