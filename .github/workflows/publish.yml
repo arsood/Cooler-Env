@@ -19,18 +19,19 @@ jobs:
     env:
       NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # need tags so the version-tag check can find v<version>
 
-      - name: Enable Corepack
-        run: corepack enable
-
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-          cache: yarn
           registry-url: https://registry.npmjs.org
+
+      - name: Enable Corepack
+        run: |
+          command -v corepack || npm install -g corepack@0.37.0
+          corepack enable
 
       - name: Verify the version is tagged
         run: |
