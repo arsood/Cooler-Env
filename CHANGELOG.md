@@ -6,10 +6,13 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-### Changed
+### Changed (breaking)
 
 - **Minimum supported Node is now 22** (`engines.node: ">=22"`). Node 20 is
-  end-of-life. CI tests Node 22, 24, and 26.
+  end-of-life; this requires a major release. CI tests Node 22, 24, and 26.
+
+### Changed
+
 - Refreshed dev dependencies, Yarn (4.19.0), and the `resolutions` overrides.
   `yarn npm audit` now reports no advisories. CI workflows use
   `actions/checkout@v7` and `actions/setup-node@v7`, and install Corepack when
