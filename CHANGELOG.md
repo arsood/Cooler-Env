@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **Minimum supported Node is now 22** (`engines.node: ">=22"`). Node 20 is
+  end-of-life. CI tests Node 22, 24, and 26.
+- Refreshed dev dependencies, Yarn (4.19.0), and the `resolutions` overrides.
+  `yarn npm audit` now reports no advisories. CI workflows use
+  `actions/checkout@v7` and `actions/setup-node@v7`, and install Corepack when
+  the Node line does not bundle it.
+
 ## [4.0.0] - 2026-09-06
 
 ### Changed (breaking)
@@ -212,6 +223,7 @@ has changed.
 - Last release of the v2 line (`cryptify` / `aes-256-cbc` encryption). See the
   git history for details.
 
+[Unreleased]: https://github.com/arsood/Cooler-Env/compare/v4.0.0...HEAD
 [4.0.0]: https://github.com/arsood/Cooler-Env/compare/v3.0.0...v4.0.0
 [3.0.0]: https://github.com/arsood/Cooler-Env/compare/v2.1.0...v3.0.0
 [2.1.0]: https://github.com/arsood/Cooler-Env/releases/tag/v2.1.0
